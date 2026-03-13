@@ -78,9 +78,8 @@ const Home = () => {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
-  const onUpdateActiveCategoryIdx = menuCategoryId => {
+  const onUpdateActiveCategoryIdx = menuCategoryId =>
     setActiveCategoryId(menuCategoryId)
-  }
 
   const renderTabMenuList = () =>
     response.map(eachCategory => {
